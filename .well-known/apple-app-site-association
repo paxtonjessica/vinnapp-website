@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["PAJT6FX6BM.com.vinnapp.app"],
+        "components": [{ "/": "/j/*", "comment": "Invite links: vinnapp.com/j/CODE" }]
+      }
+    ]
+  }
+}
