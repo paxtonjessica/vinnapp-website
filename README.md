@@ -7,6 +7,8 @@ The website for `vinnapp.com`. Plain files, hosted for free on GitHub Pages.
 - `index.html`: the home page.
 - `CNAME`: the domain. `.nojekyll`: makes GitHub Pages publish the `.well-known` folder.
 
-Later: the privacy policy and support pages go here too (to-do item 3).
+- `privacy.html` (vinnapp.com/privacy) and `support.html` (vinnapp.com/support): the Privacy Policy and Support pages. App Store Connect links to both. `style.css` is their shared look.
+
+If the app starts collecting something new (or stops), update `privacy.html` and the App Privacy answers in App Store Connect to match.
 
 iPhones download the Apple file when VINN is installed or updated, so changes to it reach people after the next install or update.
